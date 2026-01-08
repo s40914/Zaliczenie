@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Wypozyczajacies" %>
+
+<h1>Wypozyczajacy</h1>
+
+<div id="wypozyczajacies">
+  <% @wypozyczajacies.each do |wypozyczajacy| %>
+    <%= render wypozyczajacy %>
+    <p>
+      <%= link_to "Pokaż wypożyczającego", wypozyczajacy %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "Nowy wypożyczający", new_wypozyczajacy_path %>

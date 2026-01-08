@@ -1,0 +1,18 @@
+<div id="<%= dom_id ksiazka %>" class="ksiazka-card">
+  <div>
+    <strong>Tytuł:</strong> <%= ksiazka.tytul %>
+  </div>
+
+  <div>
+    <strong>Rok:</strong> <%= ksiazka.rok %>
+  </div>
+
+  <div style="margin-top: 10px;">
+    <%= link_to "Powrót do książek", ksiazkas_path, class: "button" %>
+    <%= link_to "Edytuj", edit_ksiazka_path(ksiazka), class: "button" %>
+  </div>
+</div>
+
+
+
+

@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  ksiazka: one
+  wypozyczajacy: one
+  data_wypozyczenia: 2025-12-20
+
+two:
+  ksiazka: two
+  wypozyczajacy: two
+  data_wypozyczenia: 2025-12-20

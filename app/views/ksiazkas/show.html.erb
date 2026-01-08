@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @ksiazka %>
+
+<div>
+  <%= link_to "Edytuj Książkę", edit_ksiazka_path(@ksiazka) %> |
+  <%= link_to "Powrót do Ksiażki", ksiazkas_path %>
+
+  <%= button_to "Usuń Książkę", @ksiazka, method: :delete %>
+</div>

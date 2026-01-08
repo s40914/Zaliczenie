@@ -1,0 +1,2 @@
+class Wypozyczajacy < ApplicationRecord
+end

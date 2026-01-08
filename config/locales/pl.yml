@@ -1,0 +1,52 @@
+pl:
+  hello: "WITAJ W BIBLIOTECE MICHAŁA"
+  activerecord:
+    models:
+      ksiazka: "Książka"
+      autor: "Autor"
+      wypozyczajacy: "Wypożyczający"
+      wypozyczenie_model: "Wypożyczenie"
+    attributes:
+      ksiazka:
+        tytul: "Tytuł"
+        rok: "Rok wydania"
+      autor:
+        imie: "Imię"
+        nazwisko: "Nazwisko"
+      wypozyczajacy:
+        imie: "Imię"
+        nazwisko: "Nazwisko"
+      wypozyczenie_model:
+        ksiazka: "Książka"
+        wypozyczajacy: "Wypożyczający"
+        data_wypozyczenia: "Data wypożyczenia"
+  helpers:
+    submit:
+      create: "Dodaj %{model}"
+      update: "Aktualizuj %{model}"
+      submit: "Zapisz %{model}"
+pl:
+  activerecord:
+    models:
+      ksiazka: "Książka"
+      autor: "Autor"
+      wypozyczajacy: "Wypożyczający"
+      wypozyczenie_model: "Wypożyczenie"
+    attributes:
+      ksiazka:
+        tytul: "Tytuł"
+        rok: "Rok"
+      autor:
+        imie: "Imię"
+        nazwisko: "Nazwisko"
+      wypozyczajacy:
+        imie: "Imię"
+        nazwisko: "Nazwisko"
+      wypozyczenie_model:
+        ksiazka: "Książka"
+        wypozyczajacy: "Wypożyczający"
+        data_wypozyczenia: "Data wypożyczenia"
+  helpers:
+    submit:
+      create: "Dodaj %{model}"
+      update: "Zaktualizuj %{model}"

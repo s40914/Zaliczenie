@@ -1,0 +1,27 @@
+<%= form_with(model: wypozyczajacy) do |form| %>
+  <% if wypozyczajacy.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(wypozyczajacy.errors.count, "error") %> prohibited this wypozyczajacy from being saved:</h2>
+
+      <ul>
+        <% wypozyczajacy.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :imie, style: "display: block" %>
+    <%= form.text_field :imie %>
+  </div>
+
+  <div>
+    <%= form.label :nazwisko, style: "display: block" %>
+    <%= form.text_field :nazwisko %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>

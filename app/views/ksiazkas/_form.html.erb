@@ -1,0 +1,27 @@
+<%= form_with(model: ksiazka) do |form| %>
+  <% if ksiazka.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(ksiazka.errors.count, "error") %> prohibited this ksiazka from being saved:</h2>
+
+      <ul>
+        <% ksiazka.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :tytul, style: "display: block" %>
+    <%= form.text_field :tytul %>
+  </div>
+
+  <div>
+    <%= form.label :rok, style: "display: block" %>
+    <%= form.number_field :rok %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>

@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @wypozyczenie_model %>
+
+<div>
+  <%= link_to "Edytuj wypozyczenie ", edit_wypozyczenie_model_path(@wypozyczenie_model) %> |
+  <%= link_to "Powrót do wypożyczenia", wypozyczenie_models_path %>
+
+  <%= button_to "Usuń wypożyczenie", @wypozyczenie_model, method: :delete %>
+</div>

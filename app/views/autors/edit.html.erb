@@ -1,0 +1,12 @@
+<% content_for :title, "Editing autor" %>
+
+<h1>Editing autor</h1>
+
+<%= render "form", autor: @autor %>
+
+<br>
+
+<div>
+  <%= link_to "Pokaż Autora", @autor %> |
+  <%= link_to "Powrót do Autora", autors_path %>
+</div>

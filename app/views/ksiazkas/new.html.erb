@@ -1,0 +1,11 @@
+<% content_for :title, "New ksiazka" %>
+
+<h1>Nowa ksiazka</h1>
+
+<%= render "form", ksiazka: @ksiazka %>
+
+<br>
+
+<div>
+  <%= link_to "Powrót do książka", ksiazkas_path %>
+</div>

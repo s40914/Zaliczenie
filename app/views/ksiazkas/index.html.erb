@@ -1,0 +1,19 @@
+<div class="container">
+  <header>
+
+  </header>
+
+  <h2 style="margin-top: 20px;">Lista książek</h2>
+
+  <% @ksiazkas.each do |ksiazka| %>
+    <%= render ksiazka %>
+  <% end %>
+
+  <div style="margin-top: 15px;">
+    <%= link_to "Dodaj nową książkę", new_ksiazka_path, class: "button" %>
+  </div>
+
+  <footer>
+    © 2026 Biblioteka Szkolna
+  </footer>
+</div>

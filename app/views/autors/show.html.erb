@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @autor %>
+
+<div>
+  <%= link_to "Edytuj Autora", edit_autor_path(@autor) %> |
+  <%= link_to "Powrót do Autora", autors_path %>
+
+  <%= button_to "Usuń Autora ", @autor, method: :delete %>
+</div>

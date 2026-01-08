@@ -1,0 +1,99 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+/* ===================== */
+/* Styl podstawowy strony */
+
+/* Ogólny wygląd strony */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Nagłówek z logo */
+header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  position: relative;
+}
+
+/* Logo biblioteki w nagłówku */
+header::before {
+  content: "📚 Biblioteka Szkolna";
+  position: absolute;
+  left: 20px;
+  font-size: 20px;
+}
+
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 15px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0px 0px 10px #ccc;
+  border: 1px solid #ddd;
+}
+
+
+.ksiazka-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+
+.ksiazka-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+
+.ksiazka-card strong {
+  color: #4CAF50;
+}
+
+
+a.button {
+  display: inline-block;
+  padding: 6px 12px;
+  margin-top: 5px;
+  background-color: #4CAF50;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+a.button:hover {
+  background-color: #45a049;
+}
+
+
+footer {
+  text-align: center;
+  padding: 10px;
+  color: #666;
+  font-size: 12px;
+  margin-top: 20px;
+}
+
